@@ -1,0 +1,8357 @@
+{
+ "version": "1.21.1",
+ "server_jar": "C:\\Users\\ggq\\Downloads\\vault-feasibility-work\\servers\\server-1.21.1.jar",
+ "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+ "count_per_combo": 50,
+ "generated_at": "2027-01-01T06:43:57.643741+00:00",
+ "seeds": [
+  1234567890123456789,
+  -2913569254889641681,
+  7901234567890123456
+ ],
+ "results": [
+  {
+   "seed": 1234567890123456789,
+   "vault": "normal",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:thorns": 1,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:quick_charge": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:thorns": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 16
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 57
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:mending": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:blast_protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:fortune": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_precipice",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:punch": 1,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:impaling": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:punch": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:mending": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 74
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 96
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 10
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:punch": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:fortune": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 1234567890123456789,
+   "vault": "ominous",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:thorns": 1,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 3
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 3,
+          "minecraft:fortune": 2,
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 3,
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:diamond_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 4
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:breach": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:quick_charge": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:fire_protection": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:thorns": 1,
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 3,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:smite": 4
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": -2913569254889641681,
+   "vault": "normal",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 12
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2,
+          "minecraft:punch": 1,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 100
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 25
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:quick_charge": 1,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:feather_falling": 4
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 65
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 79
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 2,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:fortune": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 1,
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:silk_touch": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:mending": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 3,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": -2913569254889641681,
+   "vault": "ominous",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:multishot": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:density": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:quick_charge": 1,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:binding_curse": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:density": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:looting": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 7901234567890123456,
+   "vault": "normal",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:feather_falling": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 2,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:blast_protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 2,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 158
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 53
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:guster_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 128
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:mending": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:trident",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:diamond",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:quick_charge": 1,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 2,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:golden_carrot",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:arrow",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:shield",
+       "count": 1,
+       "components": {
+        "minecraft:damage": 130
+       }
+      },
+      {
+       "id": "minecraft:music_disc_precipice",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_precipice",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_precipice",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:feather_falling": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:impaling": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:iron_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:honey_bottle",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:wind_charge",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:bolt_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:iron_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 2,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_ingot",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:bow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:power": 1,
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 1
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:poison"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 7901234567890123456,
+   "vault": "ominous",
+   "entries": [
+    {
+     "index": 1,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:density": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 7,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:fire_protection": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 3,
+          "minecraft:vanishing_curse": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 3,
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "items": [
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:density": 4
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:thorns": 1,
+          "minecraft:fire_protection": 2,
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 5,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:density": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "items": [
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:projectile_protection": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 3
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 2,
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 3
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 11,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 9,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 29,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "items": [
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 3,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 5,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 32,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 33,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:fortune": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 6,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 34,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 4,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 35,
+     "items": [
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 36,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:wind_burst": 1
+         }
+        },
+        "!minecraft:enchantments": {}
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 37,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:breach": 4
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 38,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:piercing": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 7,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 39,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:flow_banner_pattern",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 40,
+     "items": [
+      {
+       "id": "minecraft:enchanted_book",
+       "count": 1,
+       "components": {
+        "minecraft:stored_enchantments": {
+         "levels": {
+          "minecraft:knockback": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 41,
+     "items": [
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 42,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 1
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 43,
+     "items": [
+      {
+       "id": "minecraft:diamond_axe",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:efficiency": 2,
+          "minecraft:unbreaking": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 12,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 44,
+     "items": [
+      {
+       "id": "minecraft:crossbow",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:unbreaking": 3
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 2
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 45,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 8,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:diamond_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:heavy_core",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 10,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 46,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:blast_protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:ominous_bottle",
+       "count": 1,
+       "components": {
+        "minecraft:ominous_bottle_amplifier": 4
+       }
+      },
+      {
+       "id": "minecraft:flow_armor_trim_smithing_template",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 47,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:iron_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:diamond",
+       "count": 2,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 8,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 48,
+     "items": [
+      {
+       "id": "minecraft:emerald_block",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 12,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 49,
+     "items": [
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 10,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:music_disc_creator",
+       "count": 1,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 11,
+       "components": {}
+      },
+      {
+       "id": "minecraft:emerald",
+       "count": 4,
+       "components": {}
+      },
+      {
+       "id": "minecraft:wind_charge",
+       "count": 9,
+       "components": {}
+      }
+     ]
+    },
+    {
+     "index": 50,
+     "items": [
+      {
+       "id": "minecraft:diamond_chestplate",
+       "count": 1,
+       "components": {
+        "minecraft:enchantments": {
+         "levels": {
+          "minecraft:protection": 2
+         }
+        }
+       }
+      },
+      {
+       "id": "minecraft:tipped_arrow",
+       "count": 6,
+       "components": {
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_slowness"
+        }
+       }
+      },
+      {
+       "id": "minecraft:enchanted_golden_apple",
+       "count": 1,
+       "components": {}
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

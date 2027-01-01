@@ -1,0 +1,18 @@
+{
+  "version": "1.21.1",
+  "source_jar": "D:\\迅雷云盘\\PCL 正式版 2.12.1\\.minecraft\\versions\\1\\1.jar",
+  "source_jar_sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+  "data_version": 3955,
+  "files": 224,
+  "enchantments": 42,
+  "item_tags": 147,
+  "enchantment_tags": 22,
+  "loot_tables": 13,
+  "language": {
+    "asset_index": "17",
+    "object": "minecraft/lang/zh_cn.json",
+    "sha1": "f87510f4509890eaf176e0de1430f6bb326a6800",
+    "size": 555146,
+    "file": "lang/zh_cn.json"
+  }
+}

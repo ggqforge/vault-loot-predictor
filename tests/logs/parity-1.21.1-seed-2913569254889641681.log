@@ -1,0 +1,695 @@
+Starting net.minecraft.server.Main
+[14:43:28] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:43:30] [ServerMain/INFO]: No existing world data, creating new world
+[14:43:30] [ServerMain/ERROR]: No key layers in MapLike[{}]
+[14:43:31] [ServerMain/INFO]: Loaded 1290 recipes
+[14:43:31] [ServerMain/INFO]: Loaded 1399 advancements
+[14:43:31] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[14:43:31] [Server thread/INFO]: Loading properties
+[14:43:31] [Server thread/INFO]: Default game type: SURVIVAL
+[14:43:31] [Server thread/INFO]: Generating keypair
+[14:43:31] [Server thread/INFO]: Starting Minecraft server on *:25701
+[14:43:32] [Server thread/INFO]: Using default channel type
+[14:43:32] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:43:32] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:43:32] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:43:32] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:43:32] [Server thread/INFO]: Preparing level "world"
+[14:43:32] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[14:43:32] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[14:43:32] [Server thread/INFO]: Time elapsed: 257 ms
+[14:43:32] [Server thread/INFO]: Done (0.725s)! For help, type "help"
+[14:43:33] [Server thread/INFO]: Marked chunk [0, 0] in minecraft:overworld to be force loaded
+[14:43:33] [Server thread/INFO]: Reset random sequence minecraft:chests/trial_chambers/reward
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 6, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_1
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Shield has the following entity data: {components: {"minecraft:damage": 12}, count: 1, id: "minecraft:shield"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_2
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Arrow has the following entity data: {count: 3, id: "minecraft:arrow"}
+[14:43:33] [Server thread/INFO]: Iron Ingot has the following entity data: {count: 1, id: "minecraft:iron_ingot"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_3
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_4
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Bow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:power": 2, "minecraft:punch": 1, "minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:bow"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Iron Ingot has the following entity data: {count: 3, id: "minecraft:iron_ingot"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 6, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_5
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_6
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_7
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Shield has the following entity data: {components: {"minecraft:damage": 100}, count: 1, id: "minecraft:shield"}
+[14:43:33] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_8
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Arrow has the following entity data: {count: 3, id: "minecraft:arrow"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Iron Ingot has the following entity data: {count: 4, id: "minecraft:iron_ingot"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_9
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Bow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:bow"}
+[14:43:33] [Server thread/INFO]: Arrow has the following entity data: {count: 8, id: "minecraft:arrow"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_10
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Iron Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:protection": 1}}}, count: 1, id: "minecraft:iron_chestplate"}
+[14:43:33] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 4, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:bolt_armor_trim_smithing_template"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_11
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Shield has the following entity data: {components: {"minecraft:damage": 25}, count: 1, id: "minecraft:shield"}
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:bolt_armor_trim_smithing_template"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_12
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 2 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_13
+[14:43:33] [Server thread/INFO]: Killed 2 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:quick_charge": 1, "minecraft:piercing": 2}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_14
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Arrow has the following entity data: {count: 5, id: "minecraft:arrow"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_15
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Arrow has the following entity data: {count: 2, id: "minecraft:arrow"}
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_16
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 7, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_17
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 3 items
+[14:43:33] [Server thread/INFO]: Iron Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 1}}}, count: 1, id: "minecraft:iron_axe"}
+[14:43:33] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_18
+[14:43:33] [Server thread/INFO]: Killed 3 entities
+[14:43:33] [Server thread/INFO]: Dropped 4 items
+[14:43:33] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:feather_falling": 4}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:33] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_19
+[14:43:33] [Server thread/INFO]: Killed 4 entities
+[14:43:33] [Server thread/INFO]: Dropped 2 items
+[14:43:33] [Server thread/INFO]: Shield has the following entity data: {components: {"minecraft:damage": 65}, count: 1, id: "minecraft:shield"}
+[14:43:33] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:33] [Server thread/INFO]: [Not Secure] [Server] VPARITY_20
+[14:43:34] [Server thread/INFO]: Killed 2 entities
+[14:43:34] [Server thread/INFO]: Dropped 2 items
+[14:43:34] [Server thread/INFO]: Golden Carrot has the following entity data: {count: 1, id: "minecraft:golden_carrot"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_21
+[14:43:34] [Server thread/INFO]: Killed 2 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:piercing": 1}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:bolt_armor_trim_smithing_template"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_22
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 5 items
+[14:43:34] [Server thread/INFO]: Shield has the following entity data: {components: {"minecraft:damage": 79}, count: 1, id: "minecraft:shield"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 2, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Trident has the following entity data: {count: 1, id: "minecraft:trident"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_23
+[14:43:34] [Server thread/INFO]: Killed 5 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_24
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Diamond Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:diamond_chestplate"}
+[14:43:34] [Server thread/INFO]: Arrow has the following entity data: {count: 5, id: "minecraft:arrow"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_25
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 5 items
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 6, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:guster_banner_pattern"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_26
+[14:43:34] [Server thread/INFO]: Killed 5 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 8, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Arrow has the following entity data: {count: 3, id: "minecraft:arrow"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_27
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 2 items
+[14:43:34] [Server thread/INFO]: Iron Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:protection": 1}}}, count: 1, id: "minecraft:iron_chestplate"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_28
+[14:43:34] [Server thread/INFO]: Killed 2 entities
+[14:43:34] [Server thread/INFO]: Dropped 2 items
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 7, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_29
+[14:43:34] [Server thread/INFO]: Killed 2 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Golden Carrot has the following entity data: {count: 2, id: "minecraft:golden_carrot"}
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 2, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Trident has the following entity data: {count: 1, id: "minecraft:trident"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_30
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Bow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:bow"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Trident has the following entity data: {count: 1, id: "minecraft:trident"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_31
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Diamond Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:protection": 2, "minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:diamond_chestplate"}
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:guster_banner_pattern"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_32
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 4, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Arrow has the following entity data: {count: 2, id: "minecraft:arrow"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_33
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_34
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 4 items
+[14:43:34] [Server thread/INFO]: Golden Carrot has the following entity data: {count: 1, id: "minecraft:golden_carrot"}
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 1}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: Arrow has the following entity data: {count: 4, id: "minecraft:arrow"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_35
+[14:43:34] [Server thread/INFO]: Killed 4 entities
+[14:43:34] [Server thread/INFO]: Dropped 2 items
+[14:43:34] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:fortune": 2}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_36
+[14:43:34] [Server thread/INFO]: Killed 2 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Iron Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:projectile_protection": 1, "minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:iron_chestplate"}
+[14:43:34] [Server thread/INFO]: Arrow has the following entity data: {count: 5, id: "minecraft:arrow"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_37
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Iron Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:iron_chestplate"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_38
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 3 items
+[14:43:34] [Server thread/INFO]: Ominous Bottle has the following entity data: {count: 1, id: "minecraft:ominous_bottle"}
+[14:43:34] [Server thread/INFO]: Wind Charge has the following entity data: {count: 6, id: "minecraft:wind_charge"}
+[14:43:34] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_39
+[14:43:34] [Server thread/INFO]: Killed 3 entities
+[14:43:34] [Server thread/INFO]: Dropped 5 items
+[14:43:34] [Server thread/INFO]: Iron Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2, "minecraft:silk_touch": 1}}}, count: 1, id: "minecraft:iron_axe"}
+[14:43:34] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:34] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:34] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:34] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:34] [Server thread/INFO]: [Not Secure] [Server] VPARITY_40
+[14:43:35] [Server thread/INFO]: Killed 5 entities
+[14:43:35] [Server thread/INFO]: Dropped 5 items
+[14:43:35] [Server thread/INFO]: Bow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:bow"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 2, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 3, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_41
+[14:43:35] [Server thread/INFO]: Killed 5 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Bow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:power": 2, "minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:bow"}
+[14:43:35] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_42
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 3 items
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_43
+[14:43:35] [Server thread/INFO]: Killed 3 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Arrow has the following entity data: {count: 2, id: "minecraft:arrow"}
+[14:43:35] [Server thread/INFO]: Ominous Bottle has the following entity data: {count: 1, id: "minecraft:ominous_bottle"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Arrow has the following entity data: {count: 7, id: "minecraft:arrow"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_44
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Golden Carrot has the following entity data: {count: 2, id: "minecraft:golden_carrot"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 3, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_45
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 3 items
+[14:43:35] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:mending": 1}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:guster_banner_pattern"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_46
+[14:43:35] [Server thread/INFO]: Killed 3 entities
+[14:43:35] [Server thread/INFO]: Dropped 2 items
+[14:43:35] [Server thread/INFO]: Iron Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2, "minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:iron_axe"}
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 6, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_47
+[14:43:35] [Server thread/INFO]: Killed 2 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Iron Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:iron_axe"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 2, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_48
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 5 items
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 1, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 2, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_49
+[14:43:35] [Server thread/INFO]: Killed 5 entities
+[14:43:35] [Server thread/INFO]: Dropped 3 items
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Arrow of Poison has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:poison"}}, count: 3, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: Honey Bottle has the following entity data: {count: 1, id: "minecraft:honey_bottle"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_50
+[14:43:35] [Server thread/INFO]: Killed 3 entities
+[14:43:35] [Server thread/INFO]: Reset random sequence minecraft:chests/trial_chambers/reward_ominous
+[14:43:35] [Server thread/INFO]: Dropped 2 items
+[14:43:35] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2, "minecraft:fortune": 1}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:35] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 9, id: "minecraft:tipped_arrow"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_51
+[14:43:35] [Server thread/INFO]: Killed 2 entities
+[14:43:35] [Server thread/INFO]: Dropped 3 items
+[14:43:35] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:multishot": 1}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:35] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_52
+[14:43:35] [Server thread/INFO]: Killed 3 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 9, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_53
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 3}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_54
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 3 items
+[14:43:35] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_55
+[14:43:35] [Server thread/INFO]: Killed 3 entities
+[14:43:35] [Server thread/INFO]: Dropped 5 items
+[14:43:35] [Server thread/INFO]: Block of Iron has the following entity data: {count: 1, id: "minecraft:iron_block"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_56
+[14:43:35] [Server thread/INFO]: Killed 5 entities
+[14:43:35] [Server thread/INFO]: Dropped 5 items
+[14:43:35] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 8, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_57
+[14:43:35] [Server thread/INFO]: Killed 5 entities
+[14:43:35] [Server thread/INFO]: Dropped 4 items
+[14:43:35] [Server thread/INFO]: Diamond Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:protection": 2, "minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:diamond_chestplate"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:35] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_58
+[14:43:35] [Server thread/INFO]: Killed 4 entities
+[14:43:35] [Server thread/INFO]: Dropped 2 items
+[14:43:35] [Server thread/INFO]: Block of Iron has the following entity data: {count: 1, id: "minecraft:iron_block"}
+[14:43:35] [Server thread/INFO]: Wind Charge has the following entity data: {count: 12, id: "minecraft:wind_charge"}
+[14:43:35] [Server thread/INFO]: [Not Secure] [Server] VPARITY_59
+[14:43:36] [Server thread/INFO]: Killed 2 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:density": 1}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:36] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 2}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_60
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 8, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_61
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 2, "minecraft:piercing": 2}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_62
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Block of Iron has the following entity data: {count: 1, id: "minecraft:iron_block"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_63
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 5 items
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_64
+[14:43:36] [Server thread/INFO]: Killed 5 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 9, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_65
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 2 items
+[14:43:36] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_66
+[14:43:36] [Server thread/INFO]: Killed 2 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_67
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 8, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_68
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:quick_charge": 1, "minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 9, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_69
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:piercing": 1}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_70
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 11, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_71
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:36] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:36] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_72
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Diamond Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:binding_curse": 1}}}, count: 1, id: "minecraft:diamond_chestplate"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_73
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 5 items
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 8, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 9, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_74
+[14:43:36] [Server thread/INFO]: Killed 5 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:36] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 4}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 12, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_75
+[14:43:36] [Server thread/INFO]: Killed 4 entities
+[14:43:36] [Server thread/INFO]: Dropped 3 items
+[14:43:36] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_76
+[14:43:36] [Server thread/INFO]: Killed 3 entities
+[14:43:36] [Server thread/INFO]: Dropped 2 items
+[14:43:36] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2, "minecraft:unbreaking": 2}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 11, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_77
+[14:43:36] [Server thread/INFO]: Killed 2 entities
+[14:43:36] [Server thread/INFO]: Dropped 5 items
+[14:43:36] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 10, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_78
+[14:43:36] [Server thread/INFO]: Killed 5 entities
+[14:43:36] [Server thread/INFO]: Dropped 4 items
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 9, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:36] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 8, id: "minecraft:tipped_arrow"}
+[14:43:36] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:36] [Server thread/INFO]: [Not Secure] [Server] VPARITY_79
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 5 items
+[14:43:37] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 9, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 2}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Music Disc has the following entity data: {count: 1, id: "minecraft:music_disc_creator"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_80
+[14:43:37] [Server thread/INFO]: Killed 5 entities
+[14:43:37] [Server thread/INFO]: Dropped 3 items
+[14:43:37] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_81
+[14:43:37] [Server thread/INFO]: Killed 3 entities
+[14:43:37] [Server thread/INFO]: Dropped 5 items
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 4}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_82
+[14:43:37] [Server thread/INFO]: Killed 5 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:wind_burst": 1}}, "!minecraft:enchantments": {}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Heavy Core has the following entity data: {count: 1, id: "minecraft:heavy_core"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_83
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 5 items
+[14:43:37] [Server thread/INFO]: Crossbow has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:unbreaking": 1, "minecraft:piercing": 2}}}, count: 1, id: "minecraft:crossbow"}
+[14:43:37] [Server thread/INFO]: Ominous Bottle has the following entity data: {components: {"minecraft:ominous_bottle_amplifier": 2}, count: 1, id: "minecraft:ominous_bottle"}
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 8, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_84
+[14:43:37] [Server thread/INFO]: Killed 5 entities
+[14:43:37] [Server thread/INFO]: Dropped 2 items
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_85
+[14:43:37] [Server thread/INFO]: Killed 2 entities
+[14:43:37] [Server thread/INFO]: Dropped 3 items
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 12, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 9, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 12, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_86
+[14:43:37] [Server thread/INFO]: Killed 3 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 10, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 10, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_87
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_88
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 5 items
+[14:43:37] [Server thread/INFO]: Diamond Chestplate has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:protection": 2}}}, count: 1, id: "minecraft:diamond_chestplate"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_89
+[14:43:37] [Server thread/INFO]: Killed 5 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 7, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 3, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_90
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 5 items
+[14:43:37] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:density": 3}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 4, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 8, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Music Disc has the following entity data: {count: 1, id: "minecraft:music_disc_creator"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_91
+[14:43:37] [Server thread/INFO]: Killed 5 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:looting": 3}}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 10, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Music Disc has the following entity data: {count: 1, id: "minecraft:music_disc_creator"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_92
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Diamond Axe has the following entity data: {components: {"minecraft:enchantments": {levels: {"minecraft:efficiency": 2, "minecraft:fortune": 1}}}, count: 1, id: "minecraft:diamond_axe"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 5, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Banner Pattern has the following entity data: {count: 1, id: "minecraft:flow_banner_pattern"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_93
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_94
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 3 items
+[14:43:37] [Server thread/INFO]: Golden Apple has the following entity data: {count: 1, id: "minecraft:golden_apple"}
+[14:43:37] [Server thread/INFO]: Diamond has the following entity data: {count: 2, id: "minecraft:diamond"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_95
+[14:43:37] [Server thread/INFO]: Killed 3 entities
+[14:43:37] [Server thread/INFO]: Dropped 2 items
+[14:43:37] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:wind_burst": 1}}, "!minecraft:enchantments": {}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 11, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_96
+[14:43:37] [Server thread/INFO]: Killed 2 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Block of Iron has the following entity data: {count: 1, id: "minecraft:iron_block"}
+[14:43:37] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 5, id: "minecraft:tipped_arrow"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Enchanted Golden Apple has the following entity data: {count: 1, id: "minecraft:enchanted_golden_apple"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_97
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 8, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 9, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_98
+[14:43:37] [Server thread/INFO]: Killed 4 entities
+[14:43:37] [Server thread/INFO]: Dropped 4 items
+[14:43:37] [Server thread/INFO]: Enchanted Book has the following entity data: {components: {"minecraft:stored_enchantments": {levels: {"minecraft:wind_burst": 1}}, "!minecraft:enchantments": {}}, count: 1, id: "minecraft:enchanted_book"}
+[14:43:37] [Server thread/INFO]: Emerald has the following entity data: {count: 6, id: "minecraft:emerald"}
+[14:43:37] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:37] [Server thread/INFO]: Smithing Template has the following entity data: {count: 1, id: "minecraft:flow_armor_trim_smithing_template"}
+[14:43:37] [Server thread/INFO]: [Not Secure] [Server] VPARITY_99
+[14:43:38] [Server thread/INFO]: Killed 4 entities
+[14:43:38] [Server thread/INFO]: Dropped 4 items
+[14:43:38] [Server thread/INFO]: Block of Emerald has the following entity data: {count: 1, id: "minecraft:emerald_block"}
+[14:43:38] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 7, id: "minecraft:tipped_arrow"}
+[14:43:38] [Server thread/INFO]: Wind Charge has the following entity data: {count: 11, id: "minecraft:wind_charge"}
+[14:43:38] [Server thread/INFO]: Arrow of Slowness has the following entity data: {components: {"minecraft:potion_contents": {potion: "minecraft:strong_slowness"}}, count: 4, id: "minecraft:tipped_arrow"}
+[14:43:38] [Server thread/INFO]: [Not Secure] [Server] VPARITY_100
+[14:43:38] [Server thread/INFO]: Killed 4 entities
+[14:43:38] [Server thread/INFO]: Stopping the server
+[14:43:38] [Server thread/INFO]: Stopping server
+[14:43:38] [Server thread/INFO]: Saving players
+[14:43:38] [Server thread/INFO]: Saving worlds
+[14:43:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:43:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:43:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:43:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:43:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:43:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:43:38] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

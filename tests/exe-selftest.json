@@ -1,0 +1,572 @@
+{
+  "tool": "VaultLootPredictor",
+  "tool_version": "1.0.0",
+  "selftest": true,
+  "seed": 1234567890123456789,
+  "count": 5,
+  "elapsed_seconds": 0.0678,
+  "localization": {
+    "1.21.1": {
+      "item": "蜂蜜瓶",
+      "item_iron_axe": "铁斧",
+      "enchantment": "效率 I",
+      "potion": "缓慢 IV",
+      "tipped_arrow": "剧毒之箭"
+    },
+    "26.1.2": {
+      "item": "蜂蜜瓶",
+      "item_iron_axe": "铁斧",
+      "enchantment": "效率 I",
+      "potion": "缓慢 IV",
+      "tipped_arrow": "剧毒之箭"
+    }
+  },
+  "results": [
+    {
+      "version": "1.21.1",
+      "vault": "normal",
+      "entries": [
+        {
+          "index": 1,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "levels": {
+                    "minecraft:thorns": 1,
+                    "minecraft:unbreaking": 2
+                  }
+                }
+              }
+            },
+            {
+              "id": "minecraft:arrow",
+              "count": 6,
+              "components": {}
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 1
+              }
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "items": [
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:honey_bottle",
+              "count": 2,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "items": [
+            {
+              "id": "minecraft:golden_carrot",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:arrow",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "items": [
+            {
+              "id": "minecraft:emerald",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "items": [
+            {
+              "id": "minecraft:bow",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "levels": {
+                    "minecraft:power": 1
+                  }
+                }
+              }
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.21.1",
+      "vault": "ominous",
+      "entries": [
+        {
+          "index": 1,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "levels": {
+                    "minecraft:thorns": 1,
+                    "minecraft:unbreaking": 2
+                  }
+                }
+              }
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 9,
+              "components": {}
+            },
+            {
+              "id": "minecraft:flow_banner_pattern",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "levels": {
+                    "minecraft:unbreaking": 3,
+                    "minecraft:protection": 2
+                  }
+                }
+              }
+            },
+            {
+              "id": "minecraft:diamond",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 9,
+              "components": {}
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "items": [
+            {
+              "id": "minecraft:emerald_block",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 12,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 5,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "items": [
+            {
+              "id": "minecraft:golden_apple",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 3
+              }
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 2
+              }
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "items": [
+            {
+              "id": "minecraft:golden_apple",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 4,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:diamond",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 10,
+              "components": {}
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "26.1.2",
+      "vault": "normal",
+      "entries": [
+        {
+          "index": 1,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "minecraft:thorns": 1,
+                  "minecraft:unbreaking": 2
+                }
+              }
+            },
+            {
+              "id": "minecraft:arrow",
+              "count": 6,
+              "components": {}
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 1
+              }
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "items": [
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:honey_bottle",
+              "count": 2,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "items": [
+            {
+              "id": "minecraft:golden_carrot",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:arrow",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "items": [
+            {
+              "id": "minecraft:emerald",
+              "count": 3,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 3,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "items": [
+            {
+              "id": "minecraft:bow",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "minecraft:power": 1
+                }
+              }
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "26.1.2",
+      "vault": "ominous",
+      "entries": [
+        {
+          "index": 1,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "minecraft:thorns": 1,
+                  "minecraft:unbreaking": 2
+                }
+              }
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 9,
+              "components": {}
+            },
+            {
+              "id": "minecraft:flow_banner_pattern",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "items": [
+            {
+              "id": "minecraft:diamond_chestplate",
+              "count": 1,
+              "components": {
+                "minecraft:enchantments": {
+                  "minecraft:unbreaking": 3,
+                  "minecraft:protection": 2
+                }
+              }
+            },
+            {
+              "id": "minecraft:diamond",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:wind_charge",
+              "count": 9,
+              "components": {}
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "items": [
+            {
+              "id": "minecraft:emerald_block",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 12,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 5,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "items": [
+            {
+              "id": "minecraft:golden_apple",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 3
+              }
+            },
+            {
+              "id": "minecraft:ominous_bottle",
+              "count": 1,
+              "components": {
+                "minecraft:ominous_bottle_amplifier": 2
+              }
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "items": [
+            {
+              "id": "minecraft:golden_apple",
+              "count": 1,
+              "components": {}
+            },
+            {
+              "id": "minecraft:tipped_arrow",
+              "count": 4,
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "id": "minecraft:diamond",
+              "count": 2,
+              "components": {}
+            },
+            {
+              "id": "minecraft:emerald",
+              "count": 10,
+              "components": {}
+            },
+            {
+              "id": "minecraft:enchanted_golden_apple",
+              "count": 1,
+              "components": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

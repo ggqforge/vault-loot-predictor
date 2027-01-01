@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+build/
+tests/server-*/
+tests/_smoke/
+vaultloot-error.log
+.venv/

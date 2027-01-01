@@ -1,0 +1,129 @@
+{
+  "tool_version": "1.0.0",
+  "generated_at": "2027-01-01T07:01:43.553933+00:00",
+  "expected": "2 versions x 2 vault types x 3 seeds x 50 entries = 600 entries",
+  "combos": [
+    {
+      "version": "1.21.1",
+      "seed": 1234567890123456789,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "1.21.1",
+      "seed": 1234567890123456789,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "1.21.1",
+      "seed": -2913569254889641681,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "1.21.1",
+      "seed": -2913569254889641681,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "1.21.1",
+      "seed": 7901234567890123456,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "1.21.1",
+      "seed": 7901234567890123456,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "server_generated_at": "2027-01-01T06:43:57.643741+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": 1234567890123456789,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": 1234567890123456789,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": -2913569254889641681,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": -2913569254889641681,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": 7901234567890123456,
+      "vault": "normal",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    },
+    {
+      "version": "26.1.2",
+      "seed": 7901234567890123456,
+      "vault": "ominous",
+      "entries": 50,
+      "match": true,
+      "reason": "",
+      "server_jar_sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+      "server_generated_at": "2027-01-01T06:44:48.010754+00:00"
+    }
+  ],
+  "total_entries": 600,
+  "all_ok": true
+}

@@ -1,0 +1,18 @@
+{
+  "version": "26.1.2",
+  "source_jar": "D:\\迅雷云盘\\PCL 正式版 2.12.1\\.minecraft\\versions\\26.1.2-Fabric\\26.1.2-Fabric.jar",
+  "source_jar_sha256": "b1b3158572666445eff01e82fad8c7de2e4953db6d354f311730d77a8359d0b0",
+  "data_version": 4790,
+  "files": 285,
+  "enchantments": 43,
+  "item_tags": 207,
+  "enchantment_tags": 22,
+  "loot_tables": 13,
+  "language": {
+    "asset_index": "30",
+    "object": "minecraft/lang/zh_cn.json",
+    "sha1": "9f450cda26dd5ecf227a049eaf23f9f5a28c10e7",
+    "size": 572716,
+    "file": "lang/zh_cn.json"
+  }
+}
