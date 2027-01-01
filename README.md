@@ -3,7 +3,8 @@
 Minecraft Java **1.21.1 / 26.1.2** 试炼密室 **普通宝库 / 不祥宝库** 掉落序列预测工具。
 
 GitHub 仓库：<https://github.com/ggqforge/vault-loot-predictor>  
-发布包（exe）：<https://github.com/ggqforge/vault-loot-predictor/releases>
+发布包（exe）：<https://github.com/ggqforge/vault-loot-predictor/releases>  
+许可证：[MIT](LICENSE)
 
 ![界面截图](assets/screenshot.png)
 
@@ -196,3 +197,9 @@ python build_exe.py              # 生成 dist/VaultLootPredictor.exe
 4. 不支持模组、插件或数据包修改后的战利品表；这类世界的结果需要以实际数据包为准。
 5. 官方对拍使用服务端 `/loot spawn` 调用路径；真实宝库动画/实体顺序不做逐帧模拟。
 6. 中文名称严格取自目标版本的官方 `zh_cn.json`；部分原版物品本身只显示通用译名（例如锻造模板显示“锻造模板”、旗帜图案显示“旗帜图案”、音乐唱片显示“音乐唱片”），与游戏内文本一致。
+
+## 许可证
+
+本仓库的原创代码采用 [MIT License](LICENSE)。
+
+`data/` 中从 Minecraft 客户端提取的战利品表、附魔定义、标签和官方语言文件等游戏数据，以及 `dist/` 与 Release 中打包了这些数据的 exe，其游戏数据部分归 Mojang / Microsoft 所有，**不属于 MIT 许可范围**，请按 Minecraft EULA 使用。
